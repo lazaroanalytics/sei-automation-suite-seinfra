@@ -4,7 +4,7 @@
 
 <div id="english"></div>
 
-# sei-suite-seinfra
+# sei-automation-suite-seinfra
 
 Automation suite in Python and Playwright for SEI-MG (Electronic Information System), streamlining process creation and official document generation for the state government of Minas Gerais.
 
@@ -47,7 +47,7 @@ sei-suite-seinfra/
 
 <div id="portugues"></div>
 
-# sei-suite-seinfra
+# suite-de-automação-sei-seinfra
 
 Suíte de automação em Python e Playwright para o SEI-MG (Sistema Eletrônico de Informações), otimizando a criação de processos e a geração de documentos oficiais para o governo do Estado de Minas Gerais.
 
